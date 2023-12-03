@@ -1,8 +1,68 @@
 {
-  "mod_elements": [],
-  "variable_elements": [],
+  "mod_elements": [
+    {
+      "name": "DayCounter",
+      "type": "procedure",
+      "sortid": 2,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "day_counter",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/DayCounterProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "LuSetValue",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lu_set_value",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/command/LuSetValueCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "LuSetValueProcedure",
+      "type": "procedure",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lu_set_value_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/LuSetValueProcedureProcedure.java"
+        ],
+        "dependencies": []
+      }
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "Day",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "OldCurrentWorldTime",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    }
+  ],
   "sound_elements": [],
   "language_map": {
+    "ru_ru": {},
     "en_us": {}
   },
   "foldersRoot": {
@@ -12,8 +72,9 @@
   "workspaceSettings": {
     "modid": "lithium_universe",
     "modName": "Lithium Universe",
-    "version": "0.0.1",
+    "version": "0.0.1a",
     "author": "woowz11",
+    "websiteURL": "https://mcreator.net",
     "license": "Custom license",
     "disableForgeVersionCheck": true,
     "serverSideOnly": false,
@@ -22,6 +83,7 @@
     "dependants": [],
     "mcreatorDependencies": [],
     "currentGenerator": "forge-1.20.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
     "modElementsPackage": "woowz.lithiumuniverse",
     "lockBaseModFiles": false
   },
