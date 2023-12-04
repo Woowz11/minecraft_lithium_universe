@@ -1,0 +1,11 @@
+{
+  "_fv": 47,
+  "_type": "tab",
+  "definition": {
+    "name": "Lu Interactive Items",
+    "icon": {
+      "value": "Items.REPEATER"
+    },
+    "showSearch": false
+  }
+}

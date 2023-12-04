@@ -43,28 +43,39 @@ public class LuSetValueProcedureProcedure {
 					find = true;
 					LithiumUniverseModVariables.MapVariables.get(world).Day = result_number;
 					LithiumUniverseModVariables.MapVariables.get(world).syncData(world);
+					result = result_number + "";
+				}
+				if (((StringArgumentType.getString(arguments, "valuename")).toLowerCase()).equals("modstart")) {
+					find = true;
+					LithiumUniverseModVariables.MapVariables.get(world).StartModDay = result_number;
+					LithiumUniverseModVariables.MapVariables.get(world).syncData(world);
+					result = result_number + "";
 				}
 			} else {
 				if (((StringArgumentType.getString(arguments, "valuename")).toLowerCase()).equals("day")) {
 					find = true;
 					show = LithiumUniverseModVariables.MapVariables.get(world).Day + "";
 				}
+				if (((StringArgumentType.getString(arguments, "valuename")).toLowerCase()).equals("modstart")) {
+					find = true;
+					show = LithiumUniverseModVariables.MapVariables.get(world).StartModDay + "";
+				}
 			}
 			if (find) {
 				if (set) {
 					if (entity instanceof Player _player && !_player.level().isClientSide())
-						_player.displayClientMessage(Component.literal("set"), false);
+						_player.displayClientMessage(Component.literal(("\u00A7eThe " + ("[" + (StringArgumentType.getString(arguments, "valuename")).toLowerCase() + "]") + " variable is now " + ("[" + (result).toLowerCase() + "]"))), false);
 				} else {
 					if (entity instanceof Player _player && !_player.level().isClientSide())
-						_player.displayClientMessage(Component.literal("show"), false);
+						_player.displayClientMessage(Component.literal(("\u00A7eVariable " + ("[" + (StringArgumentType.getString(arguments, "valuename")).toLowerCase() + "]") + " is " + ("[" + (show).toLowerCase() + "]"))), false);
 				}
 			} else {
 				if (entity instanceof Player _player && !_player.level().isClientSide())
-					_player.displayClientMessage(Component.literal("error not found"), false);
+					_player.displayClientMessage(Component.literal(("\u00A7cLU variable named " + ("[" + (StringArgumentType.getString(arguments, "valuename")).toLowerCase() + "]") + " was not found!")), false);
 			}
 		} else {
 			if (entity instanceof Player _player && !_player.level().isClientSide())
-				_player.displayClientMessage(Component.literal("error 3 values"), false);
+				_player.displayClientMessage(Component.literal("\u00A7cA command cannot contain more than 2 variables!"), false);
 		}
 	}
 }

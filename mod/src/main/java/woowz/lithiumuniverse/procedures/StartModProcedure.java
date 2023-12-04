@@ -8,7 +8,6 @@ import net.minecraftforge.eventbus.api.Event;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 
 import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.network.chat.Component;
 
 import javax.annotation.Nullable;
 
@@ -27,8 +26,6 @@ public class StartModProcedure {
 		if (!LithiumUniverseModVariables.MapVariables.get(world).ModLoaded) {
 			LithiumUniverseModVariables.MapVariables.get(world).StartModDay = Math.round(5 + Math.random() * 15);
 			LithiumUniverseModVariables.MapVariables.get(world).syncData(world);
-			if (!world.isClientSide() && world.getServer() != null)
-				world.getServer().getPlayerList().broadcastSystemMessage(Component.literal(("ModStart: " + LithiumUniverseModVariables.MapVariables.get(world).StartModDay)), false);
 			LithiumUniverseModVariables.MapVariables.get(world).ModLoaded = true;
 			LithiumUniverseModVariables.MapVariables.get(world).syncData(world);
 		}

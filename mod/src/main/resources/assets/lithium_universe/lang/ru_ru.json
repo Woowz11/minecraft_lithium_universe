@@ -1,1 +1,8 @@
-{}
+{
+  "item_group.lithium_universe.lu_interactive_blocks": "Lu Interactive Blocks",
+  "item_group.lithium_universe.lu_items": "Lu Items",
+  "item_group.lithium_universe.lu_mobs": "Lu Mobs",
+  "item_group.lithium_universe.lu_other": "Lu Other",
+  "item_group.lithium_universe.lublocks": "Lu Blocks",
+  "item_group.lithium_universe.lu_interactive_items": "Lu Interactive Items"
+}

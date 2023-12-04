@@ -1,0 +1,11 @@
+{
+  "_fv": 47,
+  "_type": "tab",
+  "definition": {
+    "name": "Lu Mobs",
+    "icon": {
+      "value": "Items.SPAWN_EGG#50"
+    },
+    "showSearch": false
+  }
+}

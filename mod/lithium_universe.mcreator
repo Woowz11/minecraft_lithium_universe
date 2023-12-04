@@ -23,6 +23,7 @@
     {
       "name": "LuSetValue",
       "type": "command",
+      "sortid": 9,
       "compiles": true,
       "locked_code": false,
       "registry_name": "lu_value",
@@ -96,7 +97,28 @@
         "files": [
           "src/main/java/woowz/lithiumuniverse/procedures/UpdatePlayerProcedure.java"
         ],
-        "dependencies": []
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
       },
       "path": "~/MainProcedures"
     },
@@ -147,6 +169,204 @@
         ]
       },
       "path": "~/MainProcedures"
+    },
+    {
+      "name": "DestroyingWorldDefenses",
+      "type": "procedure",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "destroying_world_defenses",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/DestroyingWorldDefensesProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/GlobalProcedures"
+    },
+    {
+      "name": "LuDestroyWorldDefenses",
+      "type": "command",
+      "sortid": 8,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lu_destroy_world_defenses",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/command/LuDestroyWorldDefensesCommand.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "PlayerInSurvival",
+      "type": "procedure",
+      "sortid": 10,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "player_in_survival",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/PlayerInSurvivalProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Return"
+    },
+    {
+      "name": "PlayerDWDSymptoms",
+      "type": "procedure",
+      "sortid": 11,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "player_dwd_symptoms",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/PlayerDWDSymptomsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Player"
+    },
+    {
+      "name": "LuDestroyWorldDefenseProcedure",
+      "type": "procedure",
+      "sortid": 12,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lu_destroy_world_defense_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/LuDestroyWorldDefenseProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "Lublocks",
+      "type": "tab",
+      "sortid": 14,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lublocks",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Gui"
+    },
+    {
+      "name": "LuItems",
+      "type": "tab",
+      "sortid": 13,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lu_items",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Gui"
+    },
+    {
+      "name": "LuInteractiveBlocks",
+      "type": "tab",
+      "sortid": 15,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lu_interactive_blocks",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Gui"
+    },
+    {
+      "name": "LuInteractiveItems",
+      "type": "tab",
+      "sortid": 16,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lu_interactive_items",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Gui"
+    },
+    {
+      "name": "LuMobs",
+      "type": "tab",
+      "sortid": 17,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lu_mobs",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Gui"
+    },
+    {
+      "name": "LuOther",
+      "type": "tab",
+      "sortid": 18,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lu_other",
+      "metadata": {
+        "files": []
+      },
+      "path": "~/Gui"
+    },
+    {
+      "name": "Moon",
+      "type": "dimension",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moon",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/dimension_type/moon.json",
+          "src/main/java/woowz/lithiumuniverse/world/dimension/MoonDimension.java",
+          "src/main/resources/data/lithium_universe/dimension/moon.json"
+        ]
+      },
+      "path": "~/Dimensions"
     }
   ],
   "variable_elements": [
@@ -173,12 +393,44 @@
       "type": "logic",
       "scope": "map",
       "value": "false"
+    },
+    {
+      "name": "DestroyedWorldDefenses",
+      "type": "logic",
+      "scope": "map",
+      "value": "false"
+    },
+    {
+      "name": "DayAfterDWD",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "RandomSeedDay1",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
     }
   ],
   "sound_elements": [],
   "language_map": {
-    "ru_ru": {},
-    "en_us": {}
+    "ru_ru": {
+      "item_group.lithium_universe.lu_interactive_blocks": "Lu Interactive Blocks",
+      "item_group.lithium_universe.lu_items": "Lu Items",
+      "item_group.lithium_universe.lu_mobs": "Lu Mobs",
+      "item_group.lithium_universe.lu_other": "Lu Other",
+      "item_group.lithium_universe.lublocks": "Lu Blocks",
+      "item_group.lithium_universe.lu_interactive_items": "Lu Interactive Items"
+    },
+    "en_us": {
+      "item_group.lithium_universe.lu_interactive_blocks": "Lu Interactive Blocks",
+      "item_group.lithium_universe.lu_items": "Lu Items",
+      "item_group.lithium_universe.lu_mobs": "Lu Mobs",
+      "item_group.lithium_universe.lu_other": "Lu Other",
+      "item_group.lithium_universe.lublocks": "Lu Blocks",
+      "item_group.lithium_universe.lu_interactive_items": "Lu Interactive Items"
+    }
   },
   "foldersRoot": {
     "name": "~",
@@ -194,6 +446,26 @@
       {
         "name": "GlobalValues",
         "children": []
+      },
+      {
+        "name": "GlobalProcedures",
+        "children": []
+      },
+      {
+        "name": "Return",
+        "children": []
+      },
+      {
+        "name": "Player",
+        "children": []
+      },
+      {
+        "name": "Gui",
+        "children": []
+      },
+      {
+        "name": "Dimensions",
+        "children": []
       }
     ]
   },
@@ -201,7 +473,7 @@
     "modid": "lithium_universe",
     "modName": "Lithium Universe",
     "version": "1.20.1",
-    "description": "Version: 0.0.1b",
+    "description": "Version: 0.0.1c",
     "author": "woowz11",
     "websiteURL": "https://mcreator.net",
     "license": "Custom license",

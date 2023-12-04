@@ -91,6 +91,9 @@ public class LithiumUniverseModVariables {
 		public double OldCurrentWorldTime = 0;
 		public double StartModDay = 0;
 		public boolean ModLoaded = false;
+		public boolean DestroyedWorldDefenses = false;
+		public double DayAfterDWD = 0;
+		public double RandomSeedDay1 = 0;
 
 		public static MapVariables load(CompoundTag tag) {
 			MapVariables data = new MapVariables();
@@ -103,6 +106,9 @@ public class LithiumUniverseModVariables {
 			OldCurrentWorldTime = nbt.getDouble("OldCurrentWorldTime");
 			StartModDay = nbt.getDouble("StartModDay");
 			ModLoaded = nbt.getBoolean("ModLoaded");
+			DestroyedWorldDefenses = nbt.getBoolean("DestroyedWorldDefenses");
+			DayAfterDWD = nbt.getDouble("DayAfterDWD");
+			RandomSeedDay1 = nbt.getDouble("RandomSeedDay1");
 		}
 
 		@Override
@@ -111,6 +117,9 @@ public class LithiumUniverseModVariables {
 			nbt.putDouble("OldCurrentWorldTime", OldCurrentWorldTime);
 			nbt.putDouble("StartModDay", StartModDay);
 			nbt.putBoolean("ModLoaded", ModLoaded);
+			nbt.putBoolean("DestroyedWorldDefenses", DestroyedWorldDefenses);
+			nbt.putDouble("DayAfterDWD", DayAfterDWD);
+			nbt.putDouble("RandomSeedDay1", RandomSeedDay1);
 			return nbt;
 		}
 
