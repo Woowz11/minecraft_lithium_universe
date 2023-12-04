@@ -2,8 +2,8 @@
   "_fv": 47,
   "_type": "command",
   "definition": {
-    "commandName": "lu_setvalue",
+    "commandName": "lu_value",
     "permissionLevel": "3",
-    "argsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"args_start\" deletable=\"false\" x=\"40\" y=\"40\"><next><block type=\"string\"><field name=\"type\">word</field><field name=\"name\">valuename</field><statement name=\"args\"><block type=\"string\"><field name=\"type\">string</field><field name=\"name\">value</field><statement name=\"args\"><block type=\"call_procedure\"><field name=\"procedure\">LuSetValueProcedure</field></block></statement></block></statement></block></next></block></xml>"
+    "argsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"args_start\" deletable=\"false\" x=\"46\" y=\"81\"><next><block type=\"string\"><field name=\"type\">word</field><field name=\"name\">valuename</field><statement name=\"args\"><block type=\"old_command\"><field name=\"procedure\">LuSetValueProcedure</field></block></statement></block></next></block></xml>"
   }
 }

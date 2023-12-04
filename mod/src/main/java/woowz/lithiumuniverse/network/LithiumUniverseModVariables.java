@@ -89,6 +89,8 @@ public class LithiumUniverseModVariables {
 		public static final String DATA_NAME = "lithium_universe_mapvars";
 		public double Day = 0;
 		public double OldCurrentWorldTime = 0;
+		public double StartModDay = 0;
+		public boolean ModLoaded = false;
 
 		public static MapVariables load(CompoundTag tag) {
 			MapVariables data = new MapVariables();
@@ -99,12 +101,16 @@ public class LithiumUniverseModVariables {
 		public void read(CompoundTag nbt) {
 			Day = nbt.getDouble("Day");
 			OldCurrentWorldTime = nbt.getDouble("OldCurrentWorldTime");
+			StartModDay = nbt.getDouble("StartModDay");
+			ModLoaded = nbt.getBoolean("ModLoaded");
 		}
 
 		@Override
 		public CompoundTag save(CompoundTag nbt) {
 			nbt.putDouble("Day", Day);
 			nbt.putDouble("OldCurrentWorldTime", OldCurrentWorldTime);
+			nbt.putDouble("StartModDay", StartModDay);
+			nbt.putBoolean("ModLoaded", ModLoaded);
 			return nbt;
 		}
 

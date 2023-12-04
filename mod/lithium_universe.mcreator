@@ -17,19 +17,21 @@
             "type": "world"
           }
         ]
-      }
+      },
+      "path": "~/GlobalValues"
     },
     {
       "name": "LuSetValue",
       "type": "command",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "lu_set_value",
+      "registry_name": "lu_value",
       "metadata": {
         "files": [
           "src/main/java/woowz/lithiumuniverse/command/LuSetValueCommand.java"
         ]
-      }
+      },
+      "path": "~/Commands"
     },
     {
       "name": "LuSetValueProcedure",
@@ -42,8 +44,109 @@
         "files": [
           "src/main/java/woowz/lithiumuniverse/procedures/LuSetValueProcedureProcedure.java"
         ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "cmdparams",
+            "type": "map"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "UpdateWorld",
+      "type": "procedure",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_world",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/UpdateWorldProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/MainProcedures"
+    },
+    {
+      "name": "UpdatePlayer",
+      "type": "procedure",
+      "sortid": 4,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "update_player",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/UpdatePlayerProcedure.java"
+        ],
         "dependencies": []
-      }
+      },
+      "path": "~/MainProcedures"
+    },
+    {
+      "name": "StartMod",
+      "type": "procedure",
+      "sortid": 5,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "start_mod",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/StartModProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/MainProcedures"
+    },
+    {
+      "name": "RenderSky",
+      "type": "procedure",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "render_sky",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/RenderSkyProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "dimension",
+            "type": "dimensiontype"
+          },
+          {
+            "name": "pose",
+            "type": "pose"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/MainProcedures"
     }
   ],
   "variable_elements": [
@@ -58,6 +161,18 @@
       "type": "number",
       "scope": "map",
       "value": "0"
+    },
+    {
+      "name": "StartModDay",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "ModLoaded",
+      "type": "logic",
+      "scope": "map",
+      "value": "false"
     }
   ],
   "sound_elements": [],
@@ -67,12 +182,26 @@
   },
   "foldersRoot": {
     "name": "~",
-    "children": []
+    "children": [
+      {
+        "name": "Commands",
+        "children": []
+      },
+      {
+        "name": "MainProcedures",
+        "children": []
+      },
+      {
+        "name": "GlobalValues",
+        "children": []
+      }
+    ]
   },
   "workspaceSettings": {
     "modid": "lithium_universe",
     "modName": "Lithium Universe",
-    "version": "0.0.1a",
+    "version": "1.20.1",
+    "description": "Version: 0.0.1b",
     "author": "woowz11",
     "websiteURL": "https://mcreator.net",
     "license": "Custom license",

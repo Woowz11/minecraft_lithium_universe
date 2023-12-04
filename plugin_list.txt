@@ -1,0 +1,6 @@
+mcreator-vcs-2023.2.1
+
+Item Tooltips - https://mcreator.net/plugin/92306/item-tooltips
+World Renderer - https://mcreator.net/plugin/93491/custom-fog-plugin-forge-1182-1192
+Shaders Utils - https://mcreator.net/plugin/99849/shaders-utils
+Kleiders Custom Renderer - https://mcreator.net/plugin/91185/kleiders-player-renderer-change-players-skin
