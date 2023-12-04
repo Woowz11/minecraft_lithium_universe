@@ -4,15 +4,15 @@
   "definition": {
     "biomesInDimension": [
       {
-        "value": "void"
+        "value": "CUSTOM:MoonBiome"
       }
     ],
     "worldGenType": "Normal world gen",
     "mainFillerBlock": {
-      "value": "Blocks.STONE#0"
+      "value": "CUSTOM:MoonStone"
     },
     "fluidBlock": {
-      "value": "Blocks.AIR"
+      "value": "CUSTOM:MoonSand"
     },
     "airColor": {
       "value": -16777216,

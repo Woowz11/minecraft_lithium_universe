@@ -1,0 +1,48 @@
+{
+  "_fv": 47,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:MoonIronIngot"
+      },
+      {
+        "value": "CUSTOM:MoonIronIngot"
+      },
+      {
+        "value": "CUSTOM:MoonIronIngot"
+      },
+      {
+        "value": "CUSTOM:MoonIronIngot"
+      },
+      {
+        "value": "CUSTOM:MoonIronIngot"
+      },
+      {
+        "value": "CUSTOM:MoonIronIngot"
+      },
+      {
+        "value": "CUSTOM:MoonIronIngot"
+      },
+      {
+        "value": "CUSTOM:MoonIronIngot"
+      },
+      {
+        "value": "CUSTOM:MoonIronIngot"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:MoonIronBlock"
+    },
+    "name": "craft_13",
+    "namespace": "mod"
+  }
+}

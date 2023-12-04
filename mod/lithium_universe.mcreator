@@ -356,6 +356,7 @@
     {
       "name": "Moon",
       "type": "dimension",
+      "sortid": 19,
       "compiles": true,
       "locked_code": false,
       "registry_name": "moon",
@@ -367,6 +368,751 @@
         ]
       },
       "path": "~/Dimensions"
+    },
+    {
+      "name": "AlienIronIngot",
+      "type": "item",
+      "sortid": 20,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alien_iron_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/models/item/alien_iron_ingot.json",
+          "src/main/java/woowz/lithiumuniverse/item/AlienIronIngotItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "DarkSteelIngot",
+      "type": "item",
+      "sortid": 21,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dark_steel_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/models/item/dark_steel_ingot.json",
+          "src/main/java/woowz/lithiumuniverse/item/DarkSteelIngotItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "AlienIronBlock",
+      "type": "block",
+      "sortid": 22,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alien_iron_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/models/item/alien_iron_block.json",
+          "src/main/resources/assets/lithium_universe/blockstates/alien_iron_block.json",
+          "src/main/java/woowz/lithiumuniverse/block/AlienIronBlockBlock.java",
+          "src/main/resources/assets/lithium_universe/models/block/alien_iron_block.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "DarkSteelBlock",
+      "type": "block",
+      "sortid": 23,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dark_steel_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/models/block/dark_steel_block.json",
+          "src/main/resources/assets/lithium_universe/models/item/dark_steel_block.json",
+          "src/main/resources/assets/lithium_universe/blockstates/dark_steel_block.json",
+          "src/main/java/woowz/lithiumuniverse/block/DarkSteelBlockBlock.java"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "Craft0",
+      "type": "recipe",
+      "sortid": 24,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_0",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_0.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft1",
+      "type": "recipe",
+      "sortid": 25,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_1.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft2",
+      "type": "recipe",
+      "sortid": 26,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_2.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft3",
+      "type": "recipe",
+      "sortid": 27,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_3.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "LuDimension",
+      "type": "command",
+      "sortid": 28,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lu_dimension",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/command/LuDimensionCommand.java"
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "LuDimensionProcedure",
+      "type": "procedure",
+      "sortid": 29,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lu_dimension_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/LuDimensionProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Commands"
+    },
+    {
+      "name": "MoonDirt",
+      "type": "block",
+      "sortid": 30,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moon_dirt",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/worldgen/placed_feature/moon_dirt.json",
+          "src/main/java/woowz/lithiumuniverse/block/MoonDirtBlock.java",
+          "src/main/resources/assets/lithium_universe/models/block/moon_dirt.json",
+          "src/main/resources/data/lithium_universe/forge/biome_modifier/moon_dirt_biome_modifier.json",
+          "src/main/resources/assets/lithium_universe/blockstates/moon_dirt.json",
+          "src/main/java/woowz/lithiumuniverse/world/features/ores/MoonDirtFeature.java",
+          "src/main/resources/assets/lithium_universe/models/item/moon_dirt.json",
+          "src/main/resources/data/lithium_universe/worldgen/configured_feature/moon_dirt.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "MoonSand",
+      "type": "block",
+      "sortid": 31,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moon_sand",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/block/MoonSandBlock.java",
+          "src/main/resources/data/lithium_universe/worldgen/configured_feature/moon_sand.json",
+          "src/main/resources/data/lithium_universe/forge/biome_modifier/moon_sand_biome_modifier.json",
+          "src/main/java/woowz/lithiumuniverse/world/features/ores/MoonSandFeature.java",
+          "src/main/resources/data/lithium_universe/worldgen/placed_feature/moon_sand.json",
+          "src/main/resources/assets/lithium_universe/models/item/moon_sand.json",
+          "src/main/resources/assets/lithium_universe/blockstates/moon_sand.json",
+          "src/main/resources/assets/lithium_universe/models/block/moon_sand.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "MoonStone",
+      "type": "block",
+      "sortid": 32,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moon_stone",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/blockstates/moon_stone.json",
+          "src/main/resources/assets/lithium_universe/models/block/moon_stone.json",
+          "src/main/java/woowz/lithiumuniverse/block/MoonStoneBlock.java",
+          "src/main/resources/assets/lithium_universe/models/item/moon_stone.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "MoonCobblestone",
+      "type": "block",
+      "sortid": 33,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moon_cobblestone",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/block/MoonCobblestoneBlock.java",
+          "src/main/resources/assets/lithium_universe/models/item/moon_cobblestone.json",
+          "src/main/resources/assets/lithium_universe/models/block/moon_cobblestone.json",
+          "src/main/resources/assets/lithium_universe/blockstates/moon_cobblestone.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "MoonBiome",
+      "type": "biome",
+      "sortid": 34,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moon_surface",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/worldgen/biome/moon_surface.json"
+        ]
+      },
+      "path": "~/Biomes"
+    },
+    {
+      "name": "RenderSkyDefault",
+      "type": "procedure",
+      "sortid": 35,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "render_sky_default",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/RenderSkyDefaultProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "pose",
+            "type": "pose"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/MainProcedures/RenderSky"
+    },
+    {
+      "name": "RenderSkyDefaultStars",
+      "type": "procedure",
+      "sortid": 36,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "render_sky_default_stars",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/RenderSkyDefaultStarsProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "pose",
+            "type": "pose"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/MainProcedures/RenderSky"
+    },
+    {
+      "name": "SkySurface",
+      "type": "procedure",
+      "sortid": 37,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sky_surface",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/SkySurfaceProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "pose",
+            "type": "pose"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/MainProcedures/DimensionSky"
+    },
+    {
+      "name": "SkyMoon",
+      "type": "procedure",
+      "sortid": 38,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sky_moon",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/SkyMoonProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "pose",
+            "type": "pose"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/MainProcedures/DimensionSky"
+    },
+    {
+      "name": "PlanetSlowFalling",
+      "type": "procedure",
+      "sortid": 39,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "planet_slow_falling",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/procedures/PlanetSlowFallingProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Planet"
+    },
+    {
+      "name": "Alien_IronPickaxe",
+      "type": "tool",
+      "sortid": 41,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alien_iron_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/models/item/alien_iron_pickaxe.json",
+          "src/main/java/woowz/lithiumuniverse/item/Alien_IronPickaxeItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "Alien_IronAxe",
+      "type": "tool",
+      "sortid": 40,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alien_iron_axe",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/item/Alien_IronAxeItem.java",
+          "src/main/resources/assets/lithium_universe/models/item/alien_iron_axe.json"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "Alien_IronSword",
+      "type": "tool",
+      "sortid": 42,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alien_iron_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/models/item/alien_iron_sword.json",
+          "src/main/java/woowz/lithiumuniverse/item/Alien_IronSwordItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "Alien_IronShovel",
+      "type": "tool",
+      "sortid": 43,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alien_iron_shovel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/models/item/alien_iron_shovel.json",
+          "src/main/java/woowz/lithiumuniverse/item/Alien_IronShovelItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "Alien_IronHoe",
+      "type": "tool",
+      "sortid": 44,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alien_iron_hoe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/models/item/alien_iron_hoe.json",
+          "src/main/java/woowz/lithiumuniverse/item/Alien_IronHoeItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "Craft4",
+      "type": "recipe",
+      "sortid": 45,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_4",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_4.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft5",
+      "type": "recipe",
+      "sortid": 46,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_5",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_5.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft6",
+      "type": "recipe",
+      "sortid": 47,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_6",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_6.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft7",
+      "type": "recipe",
+      "sortid": 48,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_7",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_7.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft8",
+      "type": "recipe",
+      "sortid": 49,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_8",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_8.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft9",
+      "type": "recipe",
+      "sortid": 50,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_9",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_9.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft10",
+      "type": "recipe",
+      "sortid": 51,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_10",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_10.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "ScrapIronBlock",
+      "type": "block",
+      "sortid": 52,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scrap_iron_block",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/lithiumuniverse/block/ScrapIronBlockBlock.java",
+          "src/main/resources/assets/lithium_universe/models/block/scrap_iron_block.json",
+          "src/main/resources/assets/lithium_universe/models/item/scrap_iron_block.json",
+          "src/main/resources/assets/lithium_universe/blockstates/scrap_iron_block.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "ScrapIronIngot",
+      "type": "item",
+      "sortid": 53,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scrap_iron_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/models/item/scrap_iron_ingot.json",
+          "src/main/java/woowz/lithiumuniverse/item/ScrapIronIngotItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "Craft11",
+      "type": "recipe",
+      "sortid": 54,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_11",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_11.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft12",
+      "type": "recipe",
+      "sortid": 55,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_12",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_12.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "MoonIronBlock",
+      "type": "block",
+      "sortid": 56,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moon_iron_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/models/block/moon_iron_block.json",
+          "src/main/resources/assets/lithium_universe/blockstates/moon_iron_block.json",
+          "src/main/java/woowz/lithiumuniverse/block/MoonIronBlockBlock.java",
+          "src/main/resources/assets/lithium_universe/models/item/moon_iron_block.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "MoonIronIngot",
+      "type": "item",
+      "sortid": 57,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moon_iron_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/models/item/moon_iron_ingot.json",
+          "src/main/java/woowz/lithiumuniverse/item/MoonIronIngotItem.java"
+        ]
+      },
+      "path": "~/Items"
+    },
+    {
+      "name": "Craft13",
+      "type": "recipe",
+      "sortid": 58,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_13",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_13.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft14",
+      "type": "recipe",
+      "sortid": 59,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_14",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_14.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft15",
+      "type": "recipe",
+      "sortid": 60,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_15",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_15.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft16",
+      "type": "recipe",
+      "sortid": 61,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_16",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_16.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft17",
+      "type": "recipe",
+      "sortid": 62,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_17",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_17.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft18",
+      "type": "recipe",
+      "sortid": 63,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_18",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_18.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft19",
+      "type": "recipe",
+      "sortid": 64,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_19",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_19.json"
+        ]
+      },
+      "path": "~/Crafts"
+    },
+    {
+      "name": "Craft20",
+      "type": "recipe",
+      "sortid": 65,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_20",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/recipes/craft_20.json"
+        ]
+      },
+      "path": "~/Crafts"
     }
   ],
   "variable_elements": [
@@ -416,20 +1162,56 @@
   "sound_elements": [],
   "language_map": {
     "ru_ru": {
-      "item_group.lithium_universe.lu_interactive_blocks": "Lu Interactive Blocks",
-      "item_group.lithium_universe.lu_items": "Lu Items",
-      "item_group.lithium_universe.lu_mobs": "Lu Mobs",
-      "item_group.lithium_universe.lu_other": "Lu Other",
-      "item_group.lithium_universe.lublocks": "Lu Blocks",
-      "item_group.lithium_universe.lu_interactive_items": "Lu Interactive Items"
+      "block.lithium_universe.moon_cobblestone": "Лунный булыжник",
+      "item_group.lithium_universe.lu_interactive_blocks": "Lu Интерактивные блоки",
+      "item.lithium_universe.dark_steel_ingot": "Слиток тёмной стали",
+      "block.lithium_universe.moon_dirt": "Лунный грунт",
+      "item.lithium_universe.moon_iron_ingot": "Слиток лунного железа",
+      "block.lithium_universe.dark_steel_block": "Блок тёмной стали",
+      "item.lithium_universe.alien_iron_axe": "Топор из инопланетного железа",
+      "block.lithium_universe.alien_iron_block": "Блок инопланетного железа",
+      "block.lithium_universe.moon_stone": "Лунный камень",
+      "item.lithium_universe.alien_iron_sword": "Меч из инопланетного железа",
+      "block.lithium_universe.moon_iron_block": "Блок из лунного железа",
+      "block.lithium_universe.moon_sand": "Лунный песок",
+      "item_group.lithium_universe.lu_other": "Lu Остальное",
+      "item.lithium_universe.alien_iron_ingot": "Слиток инопланетного железа",
+      "item_group.lithium_universe.lu_items": "Lu Предметы",
+      "biome.lithium_universe.moon_surface": "Поверхность луны",
+      "item.lithium_universe.alien_iron_shovel": "Лопата из инопланетного железа",
+      "item.lithium_universe.alien_iron_pickaxe": "Кирка из инопланетного железа",
+      "item_group.lithium_universe.lu_mobs": "Lu Сущности",
+      "item.lithium_universe.scrap_iron_ingot": "Слиток дешёвого железа",
+      "item_group.lithium_universe.lublocks": "Lu Блоки",
+      "item_group.lithium_universe.lu_interactive_items": "Lu Интерактивные предметы",
+      "block.lithium_universe.scrap_iron_block": "Блок из дешёвого железа",
+      "item.lithium_universe.alien_iron_hoe": "Мотыга из инопланетного железа"
     },
     "en_us": {
+      "block.lithium_universe.moon_cobblestone": "Moon Cobblestone",
       "item_group.lithium_universe.lu_interactive_blocks": "Lu Interactive Blocks",
-      "item_group.lithium_universe.lu_items": "Lu Items",
-      "item_group.lithium_universe.lu_mobs": "Lu Mobs",
+      "item.lithium_universe.dark_steel_ingot": "Dark Steel Ingot",
+      "block.lithium_universe.moon_dirt": "Moon Dirt",
+      "item.lithium_universe.moon_iron_ingot": "Moon Iron Ingot",
+      "block.lithium_universe.dark_steel_block": "Dark Steel Block",
+      "item.lithium_universe.alien_iron_axe": "Alien Iron Axe",
+      "block.lithium_universe.alien_iron_block": "Alien Iron Block",
+      "block.lithium_universe.moon_stone": "Moon Stone",
+      "item.lithium_universe.alien_iron_sword": "Alien Iron Sword",
+      "block.lithium_universe.moon_iron_block": "Moon Iron Block",
+      "block.lithium_universe.moon_sand": "Moon Sand",
       "item_group.lithium_universe.lu_other": "Lu Other",
+      "item.lithium_universe.alien_iron_ingot": "Alien Iron Ingot",
+      "item_group.lithium_universe.lu_items": "Lu Items",
+      "biome.lithium_universe.moon_surface": "Moon Surface",
+      "item.lithium_universe.alien_iron_shovel": "Alien Iron Shovel",
+      "item.lithium_universe.alien_iron_pickaxe": "Alien Iron Pickaxe",
+      "item_group.lithium_universe.lu_mobs": "Lu Mobs",
+      "item.lithium_universe.scrap_iron_ingot": "Scrap Iron Ingot",
       "item_group.lithium_universe.lublocks": "Lu Blocks",
-      "item_group.lithium_universe.lu_interactive_items": "Lu Interactive Items"
+      "item_group.lithium_universe.lu_interactive_items": "Lu Interactive Items",
+      "block.lithium_universe.scrap_iron_block": "Scrap Iron Block",
+      "item.lithium_universe.alien_iron_hoe": "Alien Iron Hoe"
     }
   },
   "foldersRoot": {
@@ -441,7 +1223,16 @@
       },
       {
         "name": "MainProcedures",
-        "children": []
+        "children": [
+          {
+            "name": "RenderSky",
+            "children": []
+          },
+          {
+            "name": "DimensionSky",
+            "children": []
+          }
+        ]
       },
       {
         "name": "GlobalValues",
@@ -466,6 +1257,26 @@
       {
         "name": "Dimensions",
         "children": []
+      },
+      {
+        "name": "Items",
+        "children": []
+      },
+      {
+        "name": "Blocks",
+        "children": []
+      },
+      {
+        "name": "Crafts",
+        "children": []
+      },
+      {
+        "name": "Biomes",
+        "children": []
+      },
+      {
+        "name": "Planet",
+        "children": []
       }
     ]
   },
@@ -473,7 +1284,7 @@
     "modid": "lithium_universe",
     "modName": "Lithium Universe",
     "version": "1.20.1",
-    "description": "Version: 0.0.1c",
+    "description": "Version: 0.0.1d",
     "author": "woowz11",
     "websiteURL": "https://mcreator.net",
     "license": "Custom license",

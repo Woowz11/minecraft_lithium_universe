@@ -1,0 +1,31 @@
+{
+  "type": "lithium_universe:moon_dirt",
+  "config": {
+    "size": 17,
+    "discard_chance_on_air_exposure": 0,
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "lithium_universe:moon_stone"
+          }
+        },
+        "state": {
+          "Name": "lithium_universe:moon_dirt"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "lithium_universe:moon_sand"
+          }
+        },
+        "state": {
+          "Name": "lithium_universe:moon_dirt"
+        }
+      }
+    ]
+  }
+}

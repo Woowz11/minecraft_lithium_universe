@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "lithium_universe:block/dark_steel_block",
+    "particle": "lithium_universe:block/dark_steel_block"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,48 @@
+{
+  "_fv": 47,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 6,
+    "group": "",
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:ScrapIronBlock"
+      },
+      {
+        "value": "CUSTOM:ScrapIronBlock"
+      },
+      {
+        "value": "CUSTOM:AlienIronBlock"
+      },
+      {
+        "value": "CUSTOM:ScrapIronBlock"
+      },
+      {
+        "value": "CUSTOM:ScrapIronBlock"
+      },
+      {
+        "value": "CUSTOM:AlienIronBlock"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:MoonIronBlock"
+    },
+    "name": "craft_17",
+    "namespace": "mod"
+  }
+}

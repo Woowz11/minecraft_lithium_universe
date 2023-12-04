@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "0"
+  ],
+  "key": {
+    "0": {
+      "item": "lithium_universe:dark_steel_block"
+    }
+  },
+  "result": {
+    "item": "lithium_universe:dark_steel_ingot",
+    "count": 9
+  }
+}

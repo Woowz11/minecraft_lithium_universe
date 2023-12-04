@@ -13,6 +13,11 @@
  */
 package woowz.lithiumuniverse;
 
+import woowz.lithiumuniverse.init.LithiumUniverseModTabs;
+import woowz.lithiumuniverse.init.LithiumUniverseModItems;
+import woowz.lithiumuniverse.init.LithiumUniverseModFeatures;
+import woowz.lithiumuniverse.init.LithiumUniverseModBlocks;
+
 import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.LogManager;
 
@@ -46,6 +51,13 @@ public class LithiumUniverseMod {
 	public LithiumUniverseMod() {
 		MinecraftForge.EVENT_BUS.register(this);
 		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
+
+		LithiumUniverseModBlocks.REGISTRY.register(bus);
+
+		LithiumUniverseModItems.REGISTRY.register(bus);
+
+		LithiumUniverseModTabs.REGISTRY.register(bus);
+		LithiumUniverseModFeatures.REGISTRY.register(bus);
 
 	}
 

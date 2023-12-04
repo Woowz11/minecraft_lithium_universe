@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "minecraft:stone"
+    "lithium_universe:moon_stone",
+    "lithium_universe:moon_dirt",
+    "lithium_universe:moon_sand"
   ]
 }

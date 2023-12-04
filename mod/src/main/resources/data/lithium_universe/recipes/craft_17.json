@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "lithium_universe:scrap_iron_block"
+    },
+    {
+      "item": "lithium_universe:scrap_iron_block"
+    },
+    {
+      "item": "lithium_universe:alien_iron_block"
+    },
+    {
+      "item": "lithium_universe:scrap_iron_block"
+    },
+    {
+      "item": "lithium_universe:scrap_iron_block"
+    },
+    {
+      "item": "lithium_universe:alien_iron_block"
+    }
+  ],
+  "result": {
+    "item": "lithium_universe:moon_iron_block",
+    "count": 6
+  }
+}

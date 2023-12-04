@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "lithium_universe:scrap_iron_ingot"
+    },
+    "1": {
+      "item": "lithium_universe:scrap_iron_ingot"
+    },
+    "2": {
+      "item": "lithium_universe:scrap_iron_ingot"
+    },
+    "3": {
+      "item": "lithium_universe:scrap_iron_ingot"
+    },
+    "4": {
+      "item": "lithium_universe:scrap_iron_ingot"
+    },
+    "5": {
+      "item": "lithium_universe:scrap_iron_ingot"
+    },
+    "6": {
+      "item": "lithium_universe:scrap_iron_ingot"
+    },
+    "7": {
+      "item": "lithium_universe:scrap_iron_ingot"
+    },
+    "8": {
+      "item": "lithium_universe:scrap_iron_ingot"
+    }
+  },
+  "result": {
+    "item": "lithium_universe:scrap_iron_block",
+    "count": 1
+  }
+}

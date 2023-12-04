@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "lithium_universe:item/alien_iron_sword"
+  }
+}

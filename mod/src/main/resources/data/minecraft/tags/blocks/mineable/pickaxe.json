@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "lithium_universe:alien_iron_block",
+    "lithium_universe:dark_steel_block",
+    "lithium_universe:moon_stone",
+    "lithium_universe:moon_cobblestone",
+    "lithium_universe:scrap_iron_block",
+    "lithium_universe:moon_iron_block"
+  ]
+}

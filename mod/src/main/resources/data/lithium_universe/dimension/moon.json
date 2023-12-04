@@ -6,7 +6,7 @@
       "type": "minecraft:multi_noise",
       "biomes": [
         {
-          "biome": "the_void",
+          "biome": "lithium_universe:moon_surface",
           "parameters": {
             "temperature": 0,
             "humidity": 0,
@@ -27,10 +27,10 @@
       "aquifers_enabled": false,
       "ore_veins_enabled": false,
       "default_block": {
-        "Name": "minecraft:stone"
+        "Name": "lithium_universe:moon_stone"
       },
       "default_fluid": {
-        "Name": "minecraft:air"
+        "Name": "lithium_universe:moon_sand"
       },
       "spawn_target": [],
       "noise": {
@@ -380,7 +380,7 @@
             "if_true": {
               "type": "minecraft:biome",
               "biome_is": [
-                "the_void"
+                "lithium_universe:moon_surface"
               ]
             },
             "then_run": {
@@ -414,17 +414,14 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:grass_block",
-                              "Properties": {
-                                "snowy": "false"
-                              }
+                              "Name": "lithium_universe:moon_dirt"
                             }
                           }
                         },
                         {
                           "type": "minecraft:block",
                           "result_state": {
-                            "Name": "minecraft:gravel"
+                            "Name": "lithium_universe:moon_sand"
                           }
                         }
                       ]
@@ -442,7 +439,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "minecraft:air"
+                        "Name": "lithium_universe:moon_sand"
                       }
                     }
                   }
