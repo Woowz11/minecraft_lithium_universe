@@ -69,6 +69,35 @@ public class SkyMoonProcedure {
 			pose.popPose();
 			pose.pushPose();
 		}
+		RenderSystem.setShaderTexture(0, new ResourceLocation(("lithium_universe" + ":textures/" + "earth_phases" + ".png")));
+		if (world instanceof ClientLevel _clientLevel) {
+			RenderSystem.setShader(GameRenderer::getPositionTexColorShader);
+			BufferBuilder _bufferBuilder = Tesselator.getInstance().getBuilder();
+			_bufferBuilder.begin(VertexFormat.Mode.QUADS, DefaultVertexFormat.POSITION_TEX_COLOR);
+			float _partialTick = Minecraft.getInstance().getPartialTick();
+			pose.popPose();
+			pose.pushPose();
+			pose.mulPose(com.mojang.math.Axis.YP.rotationDegrees(-90.0F));
+			pose.mulPose(com.mojang.math.Axis.XP.rotationDegrees(_clientLevel.getTimeOfDay(_partialTick) * 360.0F));
+			Matrix4f _matrix4f = pose.last().pose();
+			float _size = 20.0F;
+			int _i0 = world.getMoonPhase();
+			int _i1 = _i0 % 4;
+			int _i2 = _i0 / 4 % 2;
+			float _u0 = (_i1 + 1) / 4.0F;
+			float _v0 = (_i2 + 1) / 2.0F;
+			float _u1 = (_i1 + 0) / 4.0F;
+			float _v1 = (_i2 + 0) / 2.0F;
+			int _alpha = 255;
+			_alpha = (int) (_alpha * (1.0F - _clientLevel.getRainLevel(_partialTick)));
+			_bufferBuilder.vertex(_matrix4f, -_size, -100.0F, _size).uv(_u0, _v0).color(255, 255, 255, _alpha).endVertex();
+			_bufferBuilder.vertex(_matrix4f, _size, -100.0F, _size).uv(_u1, _v0).color(255, 255, 255, _alpha).endVertex();
+			_bufferBuilder.vertex(_matrix4f, _size, -100.0F, -_size).uv(_u1, _v1).color(255, 255, 255, _alpha).endVertex();
+			_bufferBuilder.vertex(_matrix4f, -_size, -100.0F, -_size).uv(_u0, _v1).color(255, 255, 255, _alpha).endVertex();
+			BufferUploader.drawWithShader(_bufferBuilder.end());
+			pose.popPose();
+			pose.pushPose();
+		}
 		RenderSystem.enableBlend();
 		RenderSystem.defaultBlendFunc();
 		{

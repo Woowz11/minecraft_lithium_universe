@@ -30,7 +30,7 @@
         "Name": "lithium_universe:moon_stone"
       },
       "default_fluid": {
-        "Name": "lithium_universe:moon_sand"
+        "Name": "minecraft:air"
       },
       "spawn_target": [],
       "noise": {
@@ -414,7 +414,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "lithium_universe:moon_dirt"
+                              "Name": "lithium_universe:moon_sand"
                             }
                           }
                         },
@@ -439,7 +439,7 @@
                     "then_run": {
                       "type": "minecraft:block",
                       "result_state": {
-                        "Name": "lithium_universe:moon_sand"
+                        "Name": "lithium_universe:moon_dirt"
                       }
                     }
                   }

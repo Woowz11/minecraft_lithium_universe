@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "012"
+  ],
+  "key": {
+    "0": {
+      "item": "lithium_universe:moon_stone"
+    },
+    "1": {
+      "item": "lithium_universe:moon_stone"
+    },
+    "2": {
+      "item": "lithium_universe:moon_stone"
+    }
+  },
+  "result": {
+    "item": "lithium_universe:moon_stone_slab",
+    "count": 6
+  }
+}

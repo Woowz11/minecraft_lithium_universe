@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "0  ",
+    "34 ",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "lithium_universe:moon_stone"
+    },
+    "3": {
+      "item": "lithium_universe:moon_stone"
+    },
+    "4": {
+      "item": "lithium_universe:moon_stone"
+    },
+    "6": {
+      "item": "lithium_universe:moon_stone"
+    },
+    "7": {
+      "item": "lithium_universe:moon_stone"
+    },
+    "8": {
+      "item": "lithium_universe:moon_stone"
+    }
+  },
+  "result": {
+    "item": "lithium_universe:moon_stone_stairs",
+    "count": 4
+  }
+}

@@ -6,7 +6,6 @@ import org.joml.Matrix4f;
 
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.level.Level;
 import net.minecraft.util.Mth;
 import net.minecraft.client.renderer.GameRenderer;
 import net.minecraft.client.multiplayer.ClientLevel;
@@ -29,7 +28,7 @@ public class RenderSkyDefaultProcedure {
 		if (LithiumUniverseModVariables.MapVariables.get(world).DestroyedWorldDefenses && 5 - LithiumUniverseModVariables.MapVariables.get(world).DayAfterDWD > 0) {
 			dwd = (5 - LithiumUniverseModVariables.MapVariables.get(world).DayAfterDWD) / 5;
 			{
-				int _color = (int) ((int) ((world instanceof Level _lvl ? _lvl.dimension() : Level.OVERWORLD) == Level.OVERWORLD ? (int) ((new Object() {
+				int _color = (int) ((int) ((int) ((new Object() {
 					public int skyColor(LevelAccessor _levelAccessor) {
 						int _color = 0;
 						if (_levelAccessor instanceof ClientLevel _clientLevel) {
@@ -39,7 +38,7 @@ public class RenderSkyDefaultProcedure {
 						}
 						return _color;
 					}
-				}).skyColor(world)) >>> 24 : 0) << 24 | (int) (Math.floor(255 * dwd) + Math.floor(((int) ((new Object() {
+				}).skyColor(world)) >>> 24) << 24 | (int) (Math.floor(255 * dwd) + Math.floor(((int) ((new Object() {
 					public int skyColor(LevelAccessor _levelAccessor) {
 						int _color = 0;
 						if (_levelAccessor instanceof ClientLevel _clientLevel) {

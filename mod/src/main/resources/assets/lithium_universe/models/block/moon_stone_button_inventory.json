@@ -1,0 +1,7 @@
+{
+  "parent": "block/button_inventory",
+  "textures": {
+    "texture": "lithium_universe:block/moon_stone"
+  },
+  "render_type": "solid"
+}

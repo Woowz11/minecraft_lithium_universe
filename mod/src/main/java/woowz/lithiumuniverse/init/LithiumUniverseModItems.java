@@ -4,6 +4,7 @@
  */
 package woowz.lithiumuniverse.init;
 
+import woowz.lithiumuniverse.item.SpaceCheeseItem;
 import woowz.lithiumuniverse.item.ScrapIronIngotItem;
 import woowz.lithiumuniverse.item.MoonIronIngotItem;
 import woowz.lithiumuniverse.item.DarkSteelIngotItem;
@@ -42,6 +43,24 @@ public class LithiumUniverseModItems {
 	public static final RegistryObject<Item> SCRAP_IRON_INGOT = REGISTRY.register("scrap_iron_ingot", () -> new ScrapIronIngotItem());
 	public static final RegistryObject<Item> MOON_IRON_BLOCK = block(LithiumUniverseModBlocks.MOON_IRON_BLOCK);
 	public static final RegistryObject<Item> MOON_IRON_INGOT = REGISTRY.register("moon_iron_ingot", () -> new MoonIronIngotItem());
+	public static final RegistryObject<Item> MOON_BRICKS = block(LithiumUniverseModBlocks.MOON_BRICKS);
+	public static final RegistryObject<Item> MOON_BIG_BRICKS = block(LithiumUniverseModBlocks.MOON_BIG_BRICKS);
+	public static final RegistryObject<Item> MOON_CHISELED = block(LithiumUniverseModBlocks.MOON_CHISELED);
+	public static final RegistryObject<Item> MOON_STONE_BUTTON = block(LithiumUniverseModBlocks.MOON_STONE_BUTTON);
+	public static final RegistryObject<Item> MOON_STONE_PRESSURE_PLATE = block(LithiumUniverseModBlocks.MOON_STONE_PRESSURE_PLATE);
+	public static final RegistryObject<Item> MOON_STONE_STAIRS = block(LithiumUniverseModBlocks.MOON_STONE_STAIRS);
+	public static final RegistryObject<Item> MOON_STONE_SLAB = block(LithiumUniverseModBlocks.MOON_STONE_SLAB);
+	public static final RegistryObject<Item> MOON_STONE_WALL = block(LithiumUniverseModBlocks.MOON_STONE_WALL);
+	public static final RegistryObject<Item> MOON_IRON_ORE = block(LithiumUniverseModBlocks.MOON_IRON_ORE);
+	public static final RegistryObject<Item> MOON_GOLD_ORE = block(LithiumUniverseModBlocks.MOON_GOLD_ORE);
+	public static final RegistryObject<Item> MOON_ALIEN_IRON_ORE = block(LithiumUniverseModBlocks.MOON_ALIEN_IRON_ORE);
+	public static final RegistryObject<Item> MOON_DIAMOND_ORE = block(LithiumUniverseModBlocks.MOON_DIAMOND_ORE);
+	public static final RegistryObject<Item> LIMESTONE = block(LithiumUniverseModBlocks.LIMESTONE);
+	public static final RegistryObject<Item> MARBLE = block(LithiumUniverseModBlocks.MARBLE);
+	public static final RegistryObject<Item> QUARTZITE = block(LithiumUniverseModBlocks.QUARTZITE);
+	public static final RegistryObject<Item> MOON_ROCK = block(LithiumUniverseModBlocks.MOON_ROCK);
+	public static final RegistryObject<Item> SPACE_CHEESE = REGISTRY.register("space_cheese", () -> new SpaceCheeseItem());
+	public static final RegistryObject<Item> SPACE_CHEESE_ORE = block(LithiumUniverseModBlocks.SPACE_CHEESE_ORE);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties()));

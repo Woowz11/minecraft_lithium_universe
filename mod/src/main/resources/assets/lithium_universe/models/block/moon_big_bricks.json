@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "lithium_universe:block/moon_big_brick",
+    "particle": "lithium_universe:block/moon_big_brick"
+  },
+  "render_type": "solid"
+}

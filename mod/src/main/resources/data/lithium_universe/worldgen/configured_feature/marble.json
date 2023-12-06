@@ -1,0 +1,20 @@
+{
+  "type": "lithium_universe:marble",
+  "config": {
+    "size": 9,
+    "discard_chance_on_air_exposure": 0,
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "blockstate_match",
+          "block_state": {
+            "Name": "lithium_universe:moon_stone"
+          }
+        },
+        "state": {
+          "Name": "lithium_universe:marble"
+        }
+      }
+    ]
+  }
+}

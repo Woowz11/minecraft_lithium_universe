@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "lithium_universe:item/space_chesse"
+  }
+}

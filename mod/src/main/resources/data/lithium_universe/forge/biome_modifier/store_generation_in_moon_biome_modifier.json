@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": {
+    "type": "forge:any"
+  },
+  "features": "lithium_universe:store_generation_in_moon",
+  "step": "surface_structures"
+}

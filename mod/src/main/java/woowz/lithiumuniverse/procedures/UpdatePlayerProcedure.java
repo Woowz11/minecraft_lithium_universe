@@ -31,5 +31,6 @@ public class UpdatePlayerProcedure {
 		if (LithiumUniverseModVariables.MapVariables.get(world).DestroyedWorldDefenses) {
 			PlayerDWDSymptomsProcedure.execute(world, x, y, z, entity);
 		}
+		PlanetSlowFallingProcedure.execute(world, entity);
 	}
 }

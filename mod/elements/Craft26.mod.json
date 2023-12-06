@@ -1,0 +1,48 @@
+{
+  "_fv": 47,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 4,
+    "group": "",
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:MoonStone"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:MoonStone"
+      },
+      {
+        "value": "CUSTOM:MoonStone"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:MoonStone"
+      },
+      {
+        "value": "CUSTOM:MoonStone"
+      },
+      {
+        "value": "CUSTOM:MoonStone"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:MoonStoneStairs"
+    },
+    "name": "craft_26",
+    "namespace": "mod"
+  }
+}

@@ -9,7 +9,7 @@ displayName="Lithium Universe"
 credits="Created using mod maker MCreator - https://mcreator.net/about"
 displayURL="https://mcreator.net"
 authors="woowz11"
-description="Version: 0.0.1c"
+description="Version: 0.0.1d"
 
 [[dependencies.lithium_universe]]
     modId="minecraft"

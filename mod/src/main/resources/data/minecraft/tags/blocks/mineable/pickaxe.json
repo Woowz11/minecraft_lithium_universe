@@ -6,6 +6,23 @@
     "lithium_universe:moon_stone",
     "lithium_universe:moon_cobblestone",
     "lithium_universe:scrap_iron_block",
-    "lithium_universe:moon_iron_block"
+    "lithium_universe:moon_iron_block",
+    "lithium_universe:moon_bricks",
+    "lithium_universe:moon_big_bricks",
+    "lithium_universe:moon_chiseled",
+    "lithium_universe:moon_stone_button",
+    "lithium_universe:moon_stone_pressure_plate",
+    "lithium_universe:moon_stone_stairs",
+    "lithium_universe:moon_stone_slab",
+    "lithium_universe:moon_stone_wall",
+    "lithium_universe:moon_iron_ore",
+    "lithium_universe:moon_gold_ore",
+    "lithium_universe:moon_alien_iron_ore",
+    "lithium_universe:moon_diamond_ore",
+    "lithium_universe:limestone",
+    "lithium_universe:marble",
+    "lithium_universe:quartzite",
+    "lithium_universe:moon_rock",
+    "lithium_universe:space_cheese_ore"
   ]
 }

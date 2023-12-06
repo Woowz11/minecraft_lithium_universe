@@ -4,10 +4,10 @@
   "definition": {
     "name": "Moon Surface",
     "groundBlock": {
-      "value": "CUSTOM:MoonDirt"
+      "value": "CUSTOM:MoonSand"
     },
     "undergroundBlock": {
-      "value": "CUSTOM:MoonSand"
+      "value": "CUSTOM:MoonDirt"
     },
     "underwaterBlock": {
       "value": "CUSTOM:MoonSand"

@@ -28,6 +28,23 @@ public class LithiumUniverseModTabs {
 				tabData.accept(LithiumUniverseModBlocks.MOON_COBBLESTONE.get().asItem());
 				tabData.accept(LithiumUniverseModBlocks.SCRAP_IRON_BLOCK.get().asItem());
 				tabData.accept(LithiumUniverseModBlocks.MOON_IRON_BLOCK.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_BRICKS.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_BIG_BRICKS.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_CHISELED.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_STONE_BUTTON.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_STONE_PRESSURE_PLATE.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_STONE_STAIRS.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_STONE_SLAB.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_STONE_WALL.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_IRON_ORE.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_GOLD_ORE.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_ALIEN_IRON_ORE.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_DIAMOND_ORE.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.LIMESTONE.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MARBLE.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.QUARTZITE.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.MOON_ROCK.get().asItem());
+				tabData.accept(LithiumUniverseModBlocks.SPACE_CHEESE_ORE.get().asItem());
 			})
 
 					.build());
@@ -37,6 +54,7 @@ public class LithiumUniverseModTabs {
 				tabData.accept(LithiumUniverseModItems.DARK_STEEL_INGOT.get());
 				tabData.accept(LithiumUniverseModItems.SCRAP_IRON_INGOT.get());
 				tabData.accept(LithiumUniverseModItems.MOON_IRON_INGOT.get());
+				tabData.accept(LithiumUniverseModItems.SPACE_CHEESE.get());
 			})
 
 					.build());

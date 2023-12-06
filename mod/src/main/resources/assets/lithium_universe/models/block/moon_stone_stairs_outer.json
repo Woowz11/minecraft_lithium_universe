@@ -1,0 +1,9 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "bottom": "lithium_universe:block/moon_stone",
+    "top": "lithium_universe:block/moon_stone",
+    "side": "lithium_universe:block/moon_stone"
+  },
+  "render_type": "solid"
+}
