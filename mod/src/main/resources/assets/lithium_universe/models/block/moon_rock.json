@@ -1,9 +1,0 @@
-{
-  "parent": "lithium_universe:custom/rock",
-  "textures": {
-    "all": "lithium_universe:block/moon_stone",
-    "particle": "lithium_universe:block/moon_stone",
-    "0": "lithium_universe:block/moon_stone"
-  },
-  "render_type": "solid"
-}

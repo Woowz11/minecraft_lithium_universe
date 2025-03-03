@@ -1,13 +1,17 @@
 {
-  "_fv": 47,
+  "_fv": 57,
   "_type": "tool",
   "definition": {
     "toolType": "Spade",
     "renderType": 0,
+    "blockingRenderType": 0,
     "texture": "alien_iron_shovel",
     "customModelName": "Normal",
+    "blockingModelName": "Normal blocking",
     "name": "Alien Iron Shovel",
-    "specialInfo": [],
+    "specialInformation": {
+      "fixedValue": []
+    },
     "creativeTab": {
       "value": "CUSTOM:LuInteractiveItems"
     },
@@ -18,7 +22,6 @@
     "damageVsEntity": 3.0,
     "usageCount": 361,
     "blocksAffected": [],
-    "hasGlow": false,
     "repairItems": [
       {
         "value": "CUSTOM:AlienIronIngot"

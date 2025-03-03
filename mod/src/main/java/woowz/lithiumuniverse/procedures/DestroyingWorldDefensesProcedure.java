@@ -1,11 +1,15 @@
 package woowz.lithiumuniverse.procedures;
 
-import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.network.chat.Component;
+import net.minecraftforge.eventbus.api.Event;
+
+import javax.annotation.Nullable;
+
 
 public class DestroyingWorldDefensesProcedure {
-	public static void execute(LevelAccessor world) {
-		if (!world.isClientSide() && world.getServer() != null)
-			world.getServer().getPlayerList().broadcastSystemMessage(Component.literal("Destroying World Defenses"), false);
-	}
+public static void execute(
+LevelAccessor world
+) {
+if (!world.isClientSide() && world.getServer() != null)
+world.getServer().getPlayerList().broadcastSystemMessage(Component.literal("Destroying World Defenses"), false);
+}
 }

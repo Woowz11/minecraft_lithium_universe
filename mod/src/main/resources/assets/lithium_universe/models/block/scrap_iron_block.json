@@ -1,8 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "lithium_universe:block/scrap_iron_block",
-    "particle": "lithium_universe:block/scrap_iron_block"
-  },
-  "render_type": "solid"
-}

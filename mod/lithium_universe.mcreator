@@ -1794,6 +1794,53 @@
         ]
       },
       "path": "~/BlockDrop"
+    },
+    {
+      "name": "Walls",
+      "type": "tag",
+      "sortid": 106,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "walls",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/tags/blocks/walls.json"
+        ]
+      },
+      "path": "~/Other"
+    },
+    {
+      "name": "MoonSmallRocks",
+      "type": "block",
+      "sortid": 107,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moon_small_rocks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lithium_universe/models/item/moon_small_rocks.json",
+          "src/main/resources/assets/lithium_universe/blockstates/moon_small_rocks.json",
+          "src/main/java/woowz/lithiumuniverse/block/MoonSmallRocksBlock.java",
+          "src/main/resources/assets/lithium_universe/models/block/moon_small_rocks.json"
+        ]
+      },
+      "path": "~/Blocks"
+    },
+    {
+      "name": "MoonSmallRocksPlacing",
+      "type": "feature",
+      "sortid": 108,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moon_small_rocks_placing",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lithium_universe/forge/biome_modifier/moon_small_rocks_placing_biome_modifier.json",
+          "src/main/resources/data/lithium_universe/worldgen/configured_feature/moon_small_rocks_placing.json",
+          "src/main/resources/data/lithium_universe/worldgen/placed_feature/moon_small_rocks_placing.json"
+        ]
+      },
+      "path": "~/Planet/Moon"
     }
   ],
   "variable_elements": [
@@ -1843,8 +1890,8 @@
   "sound_elements": [],
   "language_map": {
     "ru_ru": {
-      "block.lithium_universe.moon_cobblestone": "Лунный булыжник",
       "block.lithium_universe.limestone": "Известняк",
+      "block.lithium_universe.moon_cobblestone": "Лунный булыжник",
       "block.lithium_universe.space_cheese_ore": "Руда космического сыра",
       "item_group.lithium_universe.lu_interactive_blocks": "Lu Интерактивные блоки",
       "item.lithium_universe.dark_steel_ingot": "Слиток тёмной стали",
@@ -1882,13 +1929,14 @@
       "block.lithium_universe.moon_rock": "Лунный валун",
       "item_group.lithium_universe.lublocks": "Lu Блоки",
       "item_group.lithium_universe.lu_interactive_items": "Lu Интерактивные предметы",
+      "block.lithium_universe.moon_small_rocks": "Moon Rock",
       "block.lithium_universe.scrap_iron_block": "Блок из дешёвого железа",
       "block.lithium_universe.marble": "Мрамор",
       "item.lithium_universe.alien_iron_hoe": "Мотыга из инопланетного железа"
     },
     "en_us": {
-      "block.lithium_universe.moon_cobblestone": "Moon Cobblestone",
       "block.lithium_universe.limestone": "Limestone",
+      "block.lithium_universe.moon_cobblestone": "Moon Cobblestone",
       "block.lithium_universe.space_cheese_ore": "Space Cheese Ore",
       "item_group.lithium_universe.lu_interactive_blocks": "Lu Interactive Blocks",
       "item.lithium_universe.dark_steel_ingot": "Dark Steel Ingot",
@@ -1926,6 +1974,7 @@
       "block.lithium_universe.moon_rock": "Moon Rock",
       "item_group.lithium_universe.lublocks": "Lu Blocks",
       "item_group.lithium_universe.lu_interactive_items": "Lu Interactive Items",
+      "block.lithium_universe.moon_small_rocks": "Moon Small Rocks",
       "block.lithium_universe.scrap_iron_block": "Scrap Iron Block",
       "block.lithium_universe.marble": "Marble",
       "item.lithium_universe.alien_iron_hoe": "Alien Iron Hoe"
@@ -2006,6 +2055,10 @@
       },
       {
         "name": "Procedures",
+        "children": []
+      },
+      {
+        "name": "Other",
         "children": []
       }
     ]

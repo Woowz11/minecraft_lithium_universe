@@ -1,5 +1,5 @@
 {
-  "type": "lithium_universe:moon_dirt",
+  "type": "minecraft:ore",
   "config": {
     "size": 17,
     "discard_chance_on_air_exposure": 0,

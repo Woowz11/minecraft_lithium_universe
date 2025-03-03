@@ -1,8 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "lithium_universe:block/moon_stone_alien_iron_ore",
-    "particle": "lithium_universe:block/moon_stone_alien_iron_ore"
-  },
-  "render_type": "solid"
-}

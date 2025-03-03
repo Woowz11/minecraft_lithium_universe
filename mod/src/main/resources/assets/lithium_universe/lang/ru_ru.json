@@ -1,7 +1,7 @@
 {
-  "block.lithium_universe.limestone": "Известняк",
   "block.lithium_universe.moon_cobblestone": "Лунный булыжник",
-  "block.lithium_universe.space_cheese_ore": "Moon Iron Ore",
+  "block.lithium_universe.limestone": "Известняк",
+  "block.lithium_universe.space_cheese_ore": "Руда космического сыра",
   "item_group.lithium_universe.lu_interactive_blocks": "Lu Интерактивные блоки",
   "item.lithium_universe.dark_steel_ingot": "Слиток тёмной стали",
   "block.lithium_universe.moon_stone_stairs": "Ступеньки из лунного камня",
@@ -12,7 +12,7 @@
   "item.lithium_universe.alien_iron_axe": "Топор из инопланетного железа",
   "block.lithium_universe.moon_stone_slab": "Плита из лунного камня",
   "block.lithium_universe.moon_bricks": "Кирпичи из лунного камня",
-  "item.lithium_universe.space_cheese": "Space Cheese",
+  "item.lithium_universe.space_cheese": "Космический сыр",
   "block.lithium_universe.alien_iron_block": "Блок инопланетного железа",
   "block.lithium_universe.moon_stone_button": "Кнопка из лунного камня",
   "block.lithium_universe.moon_diamond_ore": "Лунная алмазная руда",
@@ -38,6 +38,7 @@
   "block.lithium_universe.moon_rock": "Лунный валун",
   "item_group.lithium_universe.lublocks": "Lu Блоки",
   "item_group.lithium_universe.lu_interactive_items": "Lu Интерактивные предметы",
+  "block.lithium_universe.moon_small_rocks": "Moon Rock",
   "block.lithium_universe.scrap_iron_block": "Блок из дешёвого железа",
   "block.lithium_universe.marble": "Мрамор",
   "item.lithium_universe.alien_iron_hoe": "Мотыга из инопланетного железа"

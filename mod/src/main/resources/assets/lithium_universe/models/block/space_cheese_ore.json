@@ -1,8 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "lithium_universe:block/space_chesse_ore",
-    "particle": "lithium_universe:block/space_chesse_ore"
-  },
-  "render_type": "solid"
-}

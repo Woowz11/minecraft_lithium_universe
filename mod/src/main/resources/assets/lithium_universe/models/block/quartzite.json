@@ -1,8 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "lithium_universe:block/quartzite",
-    "particle": "lithium_universe:block/quartzite"
-  },
-  "render_type": "solid"
-}

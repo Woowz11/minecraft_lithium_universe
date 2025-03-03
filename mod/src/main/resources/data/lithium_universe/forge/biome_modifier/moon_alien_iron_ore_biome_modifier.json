@@ -1,8 +1,0 @@
-{
-  "type": "forge:add_features",
-  "biomes": {
-    "type": "forge:any"
-  },
-  "features": "lithium_universe:moon_alien_iron_ore",
-  "step": "underground_ores"
-}
